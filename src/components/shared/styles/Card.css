@@ -1,0 +1,84 @@
+.card {
+  background: var(--bg-card);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-md);
+  transition: all var(--transition-base);
+  overflow: hidden;
+}
+
+.card-hoverable:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-xl);
+}
+
+.card-default {
+  background: var(--bg-card);
+}
+
+.card-glass {
+  background: var(--bg-glass);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--border-light);
+}
+
+.card-gradient {
+  background: var(--primary-gradient);
+  color: white;
+  border: none;
+}
+
+.card-padding-small .card-body {
+  padding: var(--space-sm);
+}
+
+.card-padding-medium .card-body {
+  padding: var(--space-md);
+}
+
+.card-padding-large .card-body {
+  padding: var(--space-lg);
+}
+
+.card-header {
+  padding: var(--space-lg);
+  border-bottom: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--bg-secondary);
+}
+
+.card-gradient .card-header {
+  background: rgba(255, 255, 255, 0.1);
+  border-bottom-color: rgba(255, 255, 255, 0.2);
+}
+
+.card-title {
+  font-size: var(--text-xl);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.card-gradient .card-title {
+  color: white;
+}
+
+.card-subtitle {
+  font-size: var(--text-sm);
+  color: var(--text-tertiary);
+  margin-top: 0.25rem;
+}
+
+.card-gradient .card-subtitle {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.card-body {
+  padding: var(--space-lg);
+}
+
+.card-actions {
+  display: flex;
+  gap: var(--space-sm);
+}
